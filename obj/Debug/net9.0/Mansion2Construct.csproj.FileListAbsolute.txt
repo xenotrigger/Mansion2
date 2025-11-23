@@ -1,0 +1,15 @@
+C:\Users\ndsto\Documents\Projects\Mansion2Prime\Mansion2Construct\bin\Debug\net9.0\Mansion2Construct.exe
+C:\Users\ndsto\Documents\Projects\Mansion2Prime\Mansion2Construct\bin\Debug\net9.0\Mansion2Construct.deps.json
+C:\Users\ndsto\Documents\Projects\Mansion2Prime\Mansion2Construct\bin\Debug\net9.0\Mansion2Construct.runtimeconfig.json
+C:\Users\ndsto\Documents\Projects\Mansion2Prime\Mansion2Construct\bin\Debug\net9.0\Mansion2Construct.dll
+C:\Users\ndsto\Documents\Projects\Mansion2Prime\Mansion2Construct\bin\Debug\net9.0\Mansion2Construct.pdb
+C:\Users\ndsto\Documents\Projects\Mansion2Prime\Mansion2Construct\obj\Debug\net9.0\Mansion2Construct.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ndsto\Documents\Projects\Mansion2Prime\Mansion2Construct\obj\Debug\net9.0\Mansion2Construct.AssemblyInfoInputs.cache
+C:\Users\ndsto\Documents\Projects\Mansion2Prime\Mansion2Construct\obj\Debug\net9.0\Mansion2Construct.AssemblyInfo.cs
+C:\Users\ndsto\Documents\Projects\Mansion2Prime\Mansion2Construct\obj\Debug\net9.0\Mansion2Construct.csproj.CoreCompileInputs.cache
+C:\Users\ndsto\Documents\Projects\Mansion2Prime\Mansion2Construct\obj\Debug\net9.0\Mansion2Construct.sourcelink.json
+C:\Users\ndsto\Documents\Projects\Mansion2Prime\Mansion2Construct\obj\Debug\net9.0\Mansion2Construct.dll
+C:\Users\ndsto\Documents\Projects\Mansion2Prime\Mansion2Construct\obj\Debug\net9.0\refint\Mansion2Construct.dll
+C:\Users\ndsto\Documents\Projects\Mansion2Prime\Mansion2Construct\obj\Debug\net9.0\Mansion2Construct.pdb
+C:\Users\ndsto\Documents\Projects\Mansion2Prime\Mansion2Construct\obj\Debug\net9.0\Mansion2Construct.genruntimeconfig.cache
+C:\Users\ndsto\Documents\Projects\Mansion2Prime\Mansion2Construct\obj\Debug\net9.0\ref\Mansion2Construct.dll
